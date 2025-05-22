@@ -1,0 +1,19 @@
+current directory: /mnt/c/Users/Director kinn/Downloads/todo-view/vendor/bundle/ruby/3.4.0/gems/debug-1.10.0/ext/debug
+/home/director_kinn/.local/share/mise/installs/ruby/3.4.2/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /mnt/c/Users/Director kinn/Downloads/todo-view/vendor/bundle/ruby/3.4.0/gems/debug-1.10.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20250522-13028-i1o4yc sitelibdir\=./.gem.20250522-13028-i1o4yc clean
+
+current directory: /mnt/c/Users/Director kinn/Downloads/todo-view/vendor/bundle/ruby/3.4.0/gems/debug-1.10.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20250522-13028-i1o4yc sitelibdir\=./.gem.20250522-13028-i1o4yc
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: /mnt/c/Users/Director kinn/Downloads/todo-view/vendor/bundle/ruby/3.4.0/gems/debug-1.10.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20250522-13028-i1o4yc sitelibdir\=./.gem.20250522-13028-i1o4yc install
+/usr/bin/install -c -m 0755 debug.so ./.gem.20250522-13028-i1o4yc/debug
+
+current directory: /mnt/c/Users/Director kinn/Downloads/todo-view/vendor/bundle/ruby/3.4.0/gems/debug-1.10.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20250522-13028-i1o4yc sitelibdir\=./.gem.20250522-13028-i1o4yc clean

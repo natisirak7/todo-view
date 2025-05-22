@@ -1,0 +1,21 @@
+<footer class="app-footer">
+  <p class="last-visit-info">
+    Last visited:
+    <% if @time_of_last_completed_visit.present? %>
+      <% time_diff_seconds = Time.current - @time_of_last_completed_visit %>
+      <span class="last-visit-value">
+        <% if time_diff_seconds < 60 %>
+          <%= time_diff_seconds.to_i %> seconds ago
+        <% elsif time_diff_seconds < 3600 %>
+          <%= (time_diff_seconds / 60).to_i %> minutes ago
+        <% elsif time_diff_seconds < 86400 %>
+          <%= (time_diff_seconds / 3600).to_i %> hours ago
+        <% else %>
+          <%= (time_diff_seconds / 86400).to_i %> days ago
+        <% end %>
+      </span>
+    <% else %>
+      <span class="last-visit-value">Never (this is your first visit!)</span>
+    <% end %>
+  </p>
+</footer>

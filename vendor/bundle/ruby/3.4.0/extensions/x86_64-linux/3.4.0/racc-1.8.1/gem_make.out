@@ -1,0 +1,18 @@
+current directory: /mnt/c/Users/Director kinn/Downloads/todo-view/vendor/bundle/ruby/3.4.0/gems/racc-1.8.1/ext/racc/cparse
+/home/director_kinn/.local/share/mise/installs/ruby/3.4.2/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /mnt/c/Users/Director kinn/Downloads/todo-view/vendor/bundle/ruby/3.4.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20250522-13028-j3cy6j sitelibdir\=./.gem.20250522-13028-j3cy6j clean
+
+current directory: /mnt/c/Users/Director kinn/Downloads/todo-view/vendor/bundle/ruby/3.4.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20250522-13028-j3cy6j sitelibdir\=./.gem.20250522-13028-j3cy6j
+compiling cparse.c
+linking shared-object racc/cparse.so
+
+current directory: /mnt/c/Users/Director kinn/Downloads/todo-view/vendor/bundle/ruby/3.4.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20250522-13028-j3cy6j sitelibdir\=./.gem.20250522-13028-j3cy6j install
+/usr/bin/install -c -m 0755 cparse.so ./.gem.20250522-13028-j3cy6j/racc
+
+current directory: /mnt/c/Users/Director kinn/Downloads/todo-view/vendor/bundle/ruby/3.4.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20250522-13028-j3cy6j sitelibdir\=./.gem.20250522-13028-j3cy6j clean
